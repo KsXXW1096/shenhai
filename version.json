@@ -1,7 +1,7 @@
 {
-  "version": "2.0.2",
-  "versionCode": 21,
-  "notes": "当前已是最新版",
+  "version": "2.0.3",
+  "versionCode": 22,
+  "notes": "检查更新、应用内下载安装、公告调整、弹窗关闭修复、新图标",
   "size": "约 2.5MB",
-  "url": ""
+  "url": "https://github.com/KsXXW1096/shenhai/releases/download/v2.0.3/deepsea-2.0.3.apk"
 }
